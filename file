@@ -1,0 +1,402 @@
+{
+  "about": {
+    "browser": "online",
+    "version": "21.2.1"
+  },
+  "showall": true,
+  "lang": "en",
+  "dark": "enable",
+  "favicon": "",
+  "tabtitle": "",
+  "greeting": "",
+  "greetingsize": "3",
+  "pagegap": 1,
+  "pagewidth": 1600,
+  "time": false,
+  "main": true,
+  "dateformat": "auto",
+  "quicklinks": true,
+  "textShadow": 0.2,
+  "announcements": "major",
+  "review": -1,
+  "css": "",
+  "hide": {
+    "settingsicon": true
+  },
+  "linkstyle": "medium",
+  "linktitles": true,
+  "linkbackgrounds": true,
+  "linknewtab": false,
+  "linksrow": 6,
+  "linkgroups": {
+    "on": true,
+    "selected": "Development",
+    "groups": [
+      "Front End",
+      "Company",
+      "Insurance",
+      "Development"
+    ],
+    "pinned": [],
+    "synced": []
+  },
+  "backgrounds": {
+    "type": "images",
+    "fadein": 600,
+    "blur": 15,
+    "bright": 0.8,
+    "frequency": "hour",
+    "color": "#185A63",
+    "urls": "",
+    "images": "bonjourr-images-daylight",
+    "videos": "bonjourr-videos-daylight",
+    "queries": {},
+    "texture": {
+      "type": "none"
+    }
+  },
+  "clock": {
+    "size": 1,
+    "ampm": false,
+    "analog": false,
+    "seconds": false,
+    "ampmlabel": false,
+    "worldclocks": false,
+    "timezone": "auto"
+  },
+  "worldclocks": [],
+  "analogstyle": {
+    "face": "none",
+    "hands": "modern",
+    "shape": "round",
+    "border": "#ffff",
+    "background": "#fff2"
+  },
+  "weather": {
+    "city": "kirkland",
+    "unit": "metric",
+    "provider": "",
+    "moreinfo": "none",
+    "forecast": "auto",
+    "temperature": "actual",
+    "geolocation": "approximate"
+  },
+  "notes": {
+    "on": false,
+    "width": 40,
+    "opacity": 0.1,
+    "align": "left",
+    "text": "Notes\n\n- Welcome to team based communication "
+  },
+  "searchbar": {
+    "on": false,
+    "opacity": 0.1,
+    "newtab": false,
+    "suggestions": true,
+    "engine": "default",
+    "request": "",
+    "placeholder": ""
+  },
+  "quotes": {
+    "on": false,
+    "type": "classic",
+    "frequency": "day",
+    "author": false,
+    "last": 1761228585790
+  },
+  "font": {
+    "size": "14",
+    "family": "",
+    "system": true,
+    "weightlist": [],
+    "weight": "400"
+  },
+  "supporters": {
+    "enabled": true,
+    "closed": false,
+    "month": 10
+  },
+  "move": {
+    "selection": "single",
+    "layouts": {
+      "single": {
+        "items": {},
+        "grid": [
+          [
+            "main"
+          ],
+          [
+            "quicklinks"
+          ]
+        ]
+      }
+    }
+  },
+  "linksloopkj": {
+    "_id": "linksloopkj",
+    "parent": "Insurance",
+    "order": 1,
+    "title": "United Healthcare",
+    "url": "https://www.dbp.com/"
+  },
+  "linkshbmdqr": {
+    "_id": "linkshbmdqr",
+    "parent": "Front End",
+    "order": 2,
+    "title": "Parking Validation",
+    "url": "https://v.flashvalet.com/secure/login.aspx",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://v.flashvalet.com/secure/login.aspx"
+  },
+  "linksjkmrjo": {
+    "_id": "linksjkmrjo",
+    "parent": "Front End",
+    "order": 0,
+    "title": "Oryx",
+    "url": "https://biomimetic.myoryx.com/kois/index.html#/login/"
+  },
+  "linksdqgnmk": {
+    "_id": "linksdqgnmk",
+    "parent": "Front End",
+    "order": 6,
+    "title": "Stamps",
+    "url": "https://login.stamps.com/",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://login.stamps.com/u/login?state=hKFo2SBpVnhjSkFidGZjT0FKNWhXbjRaNnZhUFN6NU5UUEVSRaFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIGN6dkY0X2Z0aGZQczR6NDhGTkVIQVZ5bWlZNFFZUXB6o2NpZNkgY3Q4TXNGM3FJaktycHZrNnhxcDZTanBJR29oQW5sckQ"
+  },
+  "linksjedrfh": {
+    "_id": "linksjedrfh",
+    "parent": "Company",
+    "order": 5,
+    "title": "Amazon",
+    "url": "https://www.amazon.com/ap/signin?openid.pape.max_auth_age=900&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fyourstore%2Fhome%3Fpath%3D%252Fgp%252Fyourstore%252Fhome%26signIn%3D1%26useRedirectOnSuccess%3D1%26action%3Dsign-out%26ref_%3Dnav_AccountFlyout_signout&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+  },
+  "linksircggj": {
+    "_id": "linksircggj",
+    "parent": "Company",
+    "order": 8,
+    "title": "Converge",
+    "url": "https://www.convergepay.com/converge-webapp/#!/login"
+  },
+  "linksqbjcpj": {
+    "_id": "linksqbjcpj",
+    "parent": "Insurance",
+    "order": 7,
+    "title": "United Concordia",
+    "url": "https://auth.unitedconcordia.com/home",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://auth.unitedconcordia.com/home?bmctx=631B249BF72C0BFF3661DEAAA98861925960B9C37E1B8B4913F17400D195CA68D01298B0A5615EDA3BFA9533D1DEC2DD62DD83F61C09A999EA3AD768B921E5E9&password=secure_string&respCookies=Secure;httponly;SameSite%3DNone;&contextType=external&miscCookies=Secure;httponly;SameSite%3DNone;&ssoCookie=Secure;httponly;SameSite%3DNone;&username=string&challenge_url=https:%2F%2Fauth.unitedconcordia.com%2F&request_id=5762761537804079398&authn_try_count=0&locale=en_US&resource_url=https%253A%252F%2"
+  },
+  "linksprmqpa": {
+    "_id": "linksprmqpa",
+    "parent": "Insurance",
+    "order": 5,
+    "title": "Principal",
+    "url": "https://accounts.principal.com/app/bookmark/0oadm2qe1orihoKba5d7/login"
+  },
+  "linksrifbpq": {
+    "_id": "linksrifbpq",
+    "parent": "Insurance",
+    "order": 2,
+    "title": "Met Dental",
+    "url": "https://federate.sso.metlife.com/as/authorization.oauth2?response_type=code&code_challenge=IxF4QcKXRn9hVB4s9B0sRJgISX3sUxAjTZmXRqobQyE&code_challenge_method=S256&client_id=pa_wam_us_md&redirect_uri=https%3A%2F%2Fmetdental.metlife.com%2Fpa%2Foidc%2Fcb&state=eyJ6aXAiOiJERUYiLCJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoickszUGJ6RkwxcFV4bmpyS3VJQVZwclZ2cktvIiwic3VmZml4IjoiNElYdWJFLjE3NDEyMDI3MzIifQ..-uSqTtEJW7Sx1QUG_ikorw.eocrn1yUw7ujS73uzSF5yknjjf6PrCqQ7CBfa8r66KwxsThQnrBfiWinAI1UsdQ2UR_G0DNJV3zZDrEp"
+  },
+  "linkscpffhr": {
+    "_id": "linkscpffhr",
+    "parent": "Company",
+    "order": 9,
+    "title": "Pay Range",
+    "url": "https://manage.payrange.com/#/login/"
+  },
+  "linkscdfrbq": {
+    "_id": "linkscdfrbq",
+    "parent": "Company",
+    "order": 6,
+    "title": "Allied Systems Products",
+    "url": "https://alliedaak.com"
+  },
+  "linksqphmba": {
+    "_id": "linksqphmba",
+    "parent": "Company",
+    "order": 2,
+    "title": "Brendan Lopez DDS",
+    "url": "https://www.chyz.com/"
+  },
+  "linksarrfjj": {
+    "_id": "linksarrfjj",
+    "parent": "Company",
+    "order": 4,
+    "title": "Stripe",
+    "url": "https://dashboard.stripe.com/login"
+  },
+  "linksfbmkaa": {
+    "_id": "linksfbmkaa",
+    "parent": "Company",
+    "order": 3,
+    "title": "Google Drive",
+    "url": "https://drive.google.com/drive/folders/0AG1ylnD4GodfUk9PVA",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://drive.google.com/drive/settings?dmr=1&ec=wgc-drive-globalnav-goto"
+  },
+  "linkslhnhjj": {
+    "_id": "linkslhnhjj",
+    "parent": "Company",
+    "order": 1,
+    "title": "Asana",
+    "url": "http://asana.com/"
+  },
+  "linksedampj": {
+    "_id": "linksedampj",
+    "parent": "Front End",
+    "order": 1,
+    "title": "Payment Portal",
+    "url": "https://stripepaymentportal-jeygr0g23-brendan-lopez-dds.vercel.app/"
+  },
+  "linksjbjchd": {
+    "_id": "linksjbjchd",
+    "parent": "Insurance",
+    "order": 0,
+    "title": "Delta Dental",
+    "folder": true
+  },
+  "linksdpfdne": {
+    "_id": "linksdpfdne",
+    "parent": "linksjbjchd",
+    "order": 0,
+    "title": "Office Toolkit",
+    "url": "https://www.dentalofficetoolkit.com/dot-ui/login"
+  },
+  "linksfgrjbb": {
+    "_id": "linksfgrjbb",
+    "parent": "linksjbjchd",
+    "order": 2,
+    "title": "Cali",
+    "url": "https://www.deltadentalins.com/ciam/login"
+  },
+  "linksppcbdk": {
+    "_id": "linksppcbdk",
+    "parent": "linksjbjchd",
+    "order": 1,
+    "title": "WA",
+    "url": "https://identity.deltadental.com/accounts/login/"
+  },
+  "linksbophki": {
+    "_id": "linksbophki",
+    "parent": "Insurance",
+    "order": 6,
+    "title": "Cigna",
+    "url": "https://cignaforhcp.cigna.com/app/login"
+  },
+  "linksrjonhj": {
+    "_id": "linksrjonhj",
+    "parent": "Insurance",
+    "order": 4,
+    "title": "Availity",
+    "url": "https://apps.availity.com"
+  },
+  "linksjekdln": {
+    "_id": "linksjekdln",
+    "parent": "Insurance",
+    "order": 3,
+    "title": "Aetna",
+    "url": "https://www.aetna.com/provweb/index.html"
+  },
+  "linksoebpko": {
+    "_id": "linksoebpko",
+    "parent": "Development",
+    "order": 0,
+    "title": "Mongo DB",
+    "url": "https://account.mongodb.com",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://admin@drbrendanlopez.com"
+  },
+  "linksqkmcri": {
+    "_id": "linksqkmcri",
+    "parent": "Development",
+    "order": 1,
+    "title": "GitHub",
+    "url": "https://github.com"
+  },
+  "linksbfhadq": {
+    "_id": "linksbfhadq",
+    "parent": "Development",
+    "order": 2,
+    "title": "Vercel",
+    "url": "https://vercel.com/"
+  },
+  "linksqejpdg": {
+    "_id": "linksqejpdg",
+    "parent": "Front End",
+    "order": 3,
+    "title": "Huntington",
+    "url": "https://www.huntington.com/"
+  },
+  "linksoqjbab": {
+    "_id": "linksoqjbab",
+    "parent": "Insurance",
+    "order": 8,
+    "title": "GEHA",
+    "url": "https://provider.mygeha.com/tpa-ap-web/?navDeepDive=portal_secureProviderHomeDefaultContent",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://identity.onehealthcareid.com/oneapp/index.html#/login"
+  },
+  "linksgcjndq": {
+    "_id": "linksgcjndq",
+    "parent": "Company",
+    "order": 0,
+    "title": "Share Point",
+    "url": "https://brendanlopez.sharepoint.com/",
+    "icon": "https://services.bonjourr.fr/favicon/blob/https://brendanlopez.sharepoint.com/"
+  },
+  "linkseqhnfc": {
+    "_id": "linkseqhnfc",
+    "parent": "Development",
+    "order": 3,
+    "title": "EmailJS",
+    "url": "https://dashboard.emailjs.com"
+  },
+  "linksihondl": {
+    "_id": "linksihondl",
+    "parent": "Company",
+    "order": 7,
+    "title": "Payment Insider",
+    "url": "https://www.mypaymentsinsider.com/ui/#/us/en_US/welcome"
+  },
+  "linksaefkdo": {
+    "_id": "linksaefkdo",
+    "parent": "Company",
+    "order": 10,
+    "title": "Cove",
+    "url": "https://mybuilding.cove.is/networks/nhGSLgwuB6/home"
+  },
+  "linksieeonp": {
+    "_id": "linksieeonp",
+    "parent": "Front End",
+    "order": 5,
+    "title": "Inventory Master",
+    "url": "https://qr-project-beta.vercel.app/"
+  },
+  "linksjfmmdg": {
+    "_id": "linksjfmmdg",
+    "parent": "Front End",
+    "order": 7,
+    "title": "MD Toolbox",
+    "url": "https://live.mdtoolbox.net/rx/ui/login.aspx"
+  },
+  "linksnpbkdn": {
+    "_id": "linksnpbkdn",
+    "parent": "Development",
+    "order": 4,
+    "title": "Cron-Job",
+    "url": "https://console.cron-job.org/"
+  },
+  "linksmmpirn": {
+    "_id": "linksmmpirn",
+    "parent": "Company",
+    "order": 11,
+    "title": "Find Tablet",
+    "url": "https://www.icloud.com/find/"
+  },
+  "linksdpepoo": {
+    "_id": "linksdpepoo",
+    "parent": "Front End",
+    "order": 4,
+    "title": "Secure Send",
+    "url": "https://www.sendinc.com/"
+  },
+  "background_solid": "#222"
+}
